@@ -1,0 +1,6 @@
+@Tka_HostAddress = http://localhost:5004
+
+GET {{Tka_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
